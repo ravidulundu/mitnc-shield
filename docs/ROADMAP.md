@@ -4,8 +4,8 @@
 - [x] Offline Cloudflare expression generation
 - [x] Read-only WAF audit
 - [x] Input validation
-- [x] Unit tests written (execution pending Rust toolchain)
-- [x] CI workflow defined (execution pending GitHub upload)
+- [x] Eight unit tests passed in GitHub Actions
+- [x] CI verified: cargo fmt, clippy, and test passed
 - [x] Documentation and upstream proposal
 
 ## v0.2 — correctness and safe planning

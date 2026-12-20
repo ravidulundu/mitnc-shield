@@ -1,5 +1,7 @@
 # MITNC Shield (prototype)
 
+[![CI](https://github.com/ravidulundu/mitnc-shield/actions/workflows/ci.yml/badge.svg)](https://github.com/ravidulundu/mitnc-shield/actions/workflows/ci.yml)
+
 An **independent, opt-in, read-only** toolkit for auditing and planning narrow Cloudflare WAF rules on infrastructure you administer. Not affiliated with or endorsed by MITNC maintainers, Cloudflare, or Anthropic.
 
 > **Status: prototype; not production-certified.** No deployment functionality exists in v0.1.2.
@@ -10,7 +12,7 @@ An **independent, opt-in, read-only** toolkit for auditing and planning narrow C
 - Read-only `audit`: verify the supplied hostname belongs to the selected zone, inspect its custom rules, and report whether an identical enabled block expression is already active.
 - Rejects malformed hostnames and zone identifiers.
 - Reads the API token from the environment without deliberately recording it, and does not create, replace or delete Cloudflare rules.
-- Deterministic output, unit tests and CI.
+- Deterministic output and 8 passing unit tests in [GitHub Actions](https://github.com/ravidulundu/mitnc-shield/actions/runs/50655497408). Live Cloudflare integration testing remains pending.
 
 ## Install and run
 

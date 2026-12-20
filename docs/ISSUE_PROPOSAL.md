@@ -4,13 +4,13 @@ I would like to contribute a small, optional companion tool for people who opera
 
 **Why a separate tool?** The MITNC README currently provides `robots.txt` directives, which express crawling preferences but are not access controls. This proposal adds a practical *infrastructure-operator* workflow without changing the MITNC license text. It does not duplicate the MIT-to-MITNC adoption CLI discussed in #67 or the watermark proposal in #30.
 
-## Initial scope (Rust prototype; CI verification pending)
+## Initial scope (Rust prototype; CI verified)
 
 - `expression --host example.com`: generate a hostname-scoped Cloudflare WAF expression offline.
 - `audit --zone-id <zone> --host example.com`: make read-only API calls to confirm zone membership and inspect the existing custom WAF ruleset.
 - Emit a JSON plan and identify whether the *identical* enabled block expression is present.
 - Validate hostnames and zone IDs; require a least-privilege API token read from the environment.
-- Include a CI workflow and eight unit tests (written; test execution not yet verified).
+- Include a CI workflow and eight passing unit tests; `cargo fmt`, `cargo clippy` and `cargo test` passed in [GitHub Actions](https://github.com/ravidulundu/mitnc-shield/actions/runs/50655497408). Live Cloudflare integration tests are pending.
 
 Example proposed expression:
 
@@ -33,6 +33,6 @@ Example proposed expression:
 2. Would you prefer a documentation-only PR pointing to a separately maintained project, rather than adding code to this license repository?
 3. Do you have naming or contribution expectations for independent companion tools?
 
-The initial Rust prototype and documentation are published at https://github.com/ravidulundu/mitnc-shield. I will provide verified CI results before requesting a README link or PR. I welcome feedback on scope and accuracy.
+The initial Rust prototype and documentation are published at https://github.com/ravidulundu/mitnc-shield. The verified CI run is linked above; I welcome maintainer feedback before requesting a README link or PR. I welcome feedback on scope and accuracy.
 
 — @ravidulundu
