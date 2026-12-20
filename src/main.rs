@@ -283,7 +283,10 @@ mod tests {
         assert!(belongs_to_zone("EXAMPLE.COM", "example.com"));
         assert!(belongs_to_zone("api.example.com", "example.com"));
         assert!(!belongs_to_zone("badexample.com", "example.com"));
-        assert!(!belongs_to_zone("example.com.attacker.invalid", "example.com"));
+        assert!(!belongs_to_zone(
+            "example.com.attacker.invalid",
+            "example.com"
+        ));
     }
 
     #[test]
